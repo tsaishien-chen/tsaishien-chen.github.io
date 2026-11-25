@@ -222,9 +222,9 @@ a:hover {
 
 .profile-name-zh {
     /* CJK glyphs render larger than Latin at equal font-size */
-    font-size: 0.85em;
+    font-size: 0.9em;
     /* CJK glyphs sit below the Latin optical center on the shared baseline */
-    vertical-align: 0.05em;
+    vertical-align: 0.1em;
     white-space: nowrap;
 }
 
